@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>US-100 — Serial request and reply</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M380 19V221" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<text x="120" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">3.3 V</text>
+<path d="M106 40H134M120 40V59" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<rect x="29" y="59" width="183" height="120" rx="6" fill="white" stroke="#34485a" stroke-width="2"/>
+<text x="111" y="123" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">US-100</text>
+<path d="M120 179V191" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120 191v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="171" y="211" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">GND</text>
+<text x="120" y="78" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">+</text>
+<text x="120" y="171" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">−</text>
+<text x="226" y="89.0" text-anchor="start" font-size="14" font-weight="normal" fill="#195db3">Trig/TX</text>
+<text x="357" y="89.0" text-anchor="end" font-size="14" font-weight="bold" fill="#195db3">GP0</text>
+<path d="M355 98.0H212m10 -6l-10 6 10 6" fill="none" stroke="#195db3" stroke-width="3" stroke-linejoin="round"/>
+<text x="226" y="133.0" text-anchor="start" font-size="14" font-weight="normal" fill="#08734b">Echo/RX</text>
+<text x="357" y="133.0" text-anchor="end" font-size="14" font-weight="bold" fill="#08734b">GP1</text>
+<path d="M212 142.0H355m-10 -6l10 6 -10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Serial request and reply</text>
+<text x="503" y="65" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Rear jumper</text>
+<circle cx="580" cy="60" r="5" fill="#233447"/>
+<circle cx="611" cy="60" r="5" fill="#233447"/>
+<text x="675" y="65" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Bridged</text>
+<path d="M580 60H611" fill="none" stroke="#233447" stroke-width="6" stroke-linejoin="round"/>
+<text x="448" y="131" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">Pico</text>
+<text x="687" y="131" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">US-100</text>
+<path d="M483 113H632m-10 -6l10 6 -10 6" fill="none" stroke="#195db3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M632 156H483m10 -6l-10 6 10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="557" y="103" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">0x55</text>
+<text x="560" y="177" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">High byte, low byte</text>
+<text x="570" y="215" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Distance in millimeters</text>
+</g>
+</svg>

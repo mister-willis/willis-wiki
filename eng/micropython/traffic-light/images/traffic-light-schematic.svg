@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Each traffic light LED has a series resistor and a shared ground</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#233447">Three outputs, one shared ground</text>
+<text x="135" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#bf3036">GP20 · Red</text>
+<path d="M135 70v10l-10 5 20 8-20 8 20 8-10 5v15" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M121 129h28l-14 23z" fill="#bf3036"/>
+<path d="M121 152h28M135 152V182" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M152 133l15 -15m-9 0h9v9 M159 146l15 -15m-9 0h9v9" fill="none" stroke="#bf3036" stroke-width="2" stroke-linejoin="round"/>
+<text x="380" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#9b6506">GP19 · Yellow</text>
+<path d="M380 70v10l-10 5 20 8-20 8 20 8-10 5v15" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M366 129h28l-14 23z" fill="#9b6506"/>
+<path d="M366 152h28M380 152V182" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M397 133l15 -15m-9 0h9v9 M404 146l15 -15m-9 0h9v9" fill="none" stroke="#9b6506" stroke-width="2" stroke-linejoin="round"/>
+<text x="625" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#08734b">GP18 · Green</text>
+<path d="M625 70v10l-10 5 20 8-20 8 20 8-10 5v15" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M611 129h28l-14 23z" fill="#08734b"/>
+<path d="M611 152h28M625 152V182" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M642 133l15 -15m-9 0h9v9 M649 146l15 -15m-9 0h9v9" fill="none" stroke="#08734b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M135 182H625" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M380 182v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="423" y="206" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">GND</text>
+<circle cx="380" cy="182" r="4" fill="#34485a"/>
+</g>
+</svg>

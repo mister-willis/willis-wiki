@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 260" width="760" height="260">
+  <title>How an active-low button works</title>
+  <desc>A resistor pulls GP12 up to 3.3 V with the switch open. Closing the switch connects GP12 to ground.</desc>
+  <defs>
+    <g id="circuit" font-family="Arial,sans-serif" font-size="16" fill="#233447">
+      <g fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round">
+        <path d="M78 60H102 M90 60V70l-9 5 18 8-18 8 18 8-9 5V148 M90 193V214 M74 214H106 M80 220H100 M86 226H94"/>
+        <path d="M90 125H199" stroke="#08734b"/>
+      </g>
+      <circle cx="90" cy="125" r="5" fill="#08734b"/>
+      <g fill="white" stroke="#33485b" stroke-width="3">
+        <circle cx="90" cy="151" r="4"/><circle cx="90" cy="189" r="4"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="760" height="260" rx="14" fill="#f5f8fb"/>
+  <path d="M380 22V238" stroke="#c1cdd8" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#233447">
+      <text x="115" y="65" fill="#a72727" font-weight="bold">3.3 V</text>
+      <text x="115" y="94">Pull-up resistor</text>
+      <text x="115" y="225">Ground</text>
+      <text x="495" y="65" fill="#a72727" font-weight="bold">3.3 V</text>
+      <text x="495" y="94">Pull-up resistor</text>
+      <text x="495" y="225">Ground</text>
+    <use xlink:href="#circuit"/>
+    <use xlink:href="#circuit" x="380"/>
+    <g font-weight="bold" font-size="20" text-anchor="middle">
+      <text x="190" y="34">Released</text><text x="570" y="34">Pressed</text>
+    </g>
+    <path d="M88 154L63 179 M470 155V185" fill="none" stroke="#08734b" stroke-width="4" stroke-linecap="round"/>
+    <text x="114" y="176">Switch open</text><text x="494" y="176">Switch closed</text>
+    <rect x="199" y="108" width="153" height="34" rx="6" fill="#d4f1e4"/>
+    <rect x="579" y="108" width="153" height="34" rx="6" fill="#dfe7ef"/>
+    <g font-weight="bold" text-anchor="middle">
+      <text x="275" y="131" fill="#07543a">GP12 reads 1</text>
+      <text x="655" y="131">GP12 reads 0</text>
+    </g>
+  </g>
+</svg>

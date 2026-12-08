@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>IR transmitter — Inside a 38 kHz burst</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M380 19V221" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<text x="120" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">3.3 V</text>
+<path d="M106 40H134M120 40V59" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<rect x="29" y="59" width="183" height="120" rx="6" fill="white" stroke="#34485a" stroke-width="2"/>
+<text x="111" y="123" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">IR transmitter</text>
+<path d="M120 179V191" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120 191v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="171" y="211" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">GND</text>
+<text x="120" y="78" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">+</text>
+<text x="120" y="171" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">−</text>
+<text x="226" y="111.0" text-anchor="start" font-size="14" font-weight="normal" fill="#7436a8">S</text>
+<text x="357" y="111.0" text-anchor="end" font-size="14" font-weight="bold" fill="#7436a8">GP14</text>
+<path d="M355 120.0H212m10 -6l-10 6 10 6" fill="none" stroke="#7436a8" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Inside a 38 kHz burst</text>
+<path d="M423 155v-72h25v72h50v-72h25v72h50v-72h25v72h50v-72h25v72h50" fill="none" stroke="#7436a8" stroke-width="4" stroke-linejoin="round"/>
+<text x="436" y="67" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">On</text>
+<text x="476" y="179" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Off</text>
+<text x="570" y="215" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">One cycle ≈ 26 µs  ·  One third on</text>
+</g>
+</svg>

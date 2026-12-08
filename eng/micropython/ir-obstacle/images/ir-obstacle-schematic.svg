@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>IR sensor module and reflected infrared light</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M380 20V220" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<text x="180" y="31" text-anchor="middle" font-size="16" font-weight="bold" fill="#a72727">3.3 V</text>
+<path d="M166 42H194M180 42V68" fill="none" stroke="#af2929" stroke-width="3" stroke-linejoin="round"/>
+<rect x="87" y="68" width="186" height="106" rx="6" fill="white" stroke="#34485a" stroke-width="2"/>
+<text x="180" y="87" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">+</text>
+<text x="180" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">IR sensor</text>
+<text x="180" y="168" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">−</text>
+<text x="258" y="109" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">S</text>
+<path d="M180 174V187" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M180 187v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="216" y="208" text-anchor="start" font-size="14" font-weight="normal" fill="#233447">GND</text>
+<path d="M273 121H355" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="316" y="107" text-anchor="middle" font-size="16" font-weight="bold" fill="#08734b">GP12</text>
+<path d="M342 114L355 121L342 128" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Reflected infrared light</text>
+<text x="570" y="213" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">More reflection can trip the sensor</text>
+<rect x="423" y="66" width="74" height="37" rx="6" fill="#dbe6ef" stroke="none" stroke-width="2"/>
+<rect x="423" y="143" width="74" height="37" rx="6" fill="#dbe6ef" stroke="none" stroke-width="2"/>
+<text x="460" y="90" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Emitter</text>
+<text x="460" y="167" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Receiver</text>
+<rect x="683" y="59" width="13" height="129" rx="6" fill="#63758b" stroke="none" stroke-width="2"/>
+<path d="M501 84L680 122L501 162M514 152L501 162L518 166" fill="none" stroke="#922e61" stroke-width="3" stroke-linejoin="round"/>
+<text x="605" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#922e61">IR</text>
+<text x="683" y="53" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Card</text>
+<text x="96" y="53" text-anchor="middle" font-size="12" font-weight="normal" fill="#233447">EN jumper fitted</text>
+</g>
+</svg>

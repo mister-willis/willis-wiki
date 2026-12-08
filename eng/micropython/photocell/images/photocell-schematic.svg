@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Photocell — Brighter light, lower resistance</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M410 14V226" fill="none" stroke="#c3d1db" stroke-width="2" stroke-linejoin="round"/>
+<text x="209" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">5:1 voltage divider</text>
+<path d="M135 110H153l6 -11 10 22 10 -22 10 22 10 -22 6 11H268V131l-10 6 20 10 -20 10 20 10 -10 6V185" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M268 185v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="268" cy="110" r="5" fill="#233447"/>
+<path d="M268 110H385m-10 -6l10 6 -10 6" fill="none" stroke="#985900" stroke-width="3" stroke-linejoin="round"/>
+<text x="344" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#985900">GP26</text>
+<text x="312" y="203" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">AGND</text>
+<text x="182" y="84" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">R1</text>
+<text x="303" y="155" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">R2</text>
+<text x="268" y="94" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">S</text>
+<text x="179" y="140" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">VCC</text>
+<rect x="15" y="73" width="120" height="74" rx="6" fill="white" stroke="#233447" stroke-width="2"/>
+<text x="75" y="116" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Photocell</text>
+<text x="75" y="43" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">5 V</text>
+<path d="M63 53H87M75 53V73" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<path d="M75 147V185" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M75 185v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="118" y="204" text-anchor="middle" font-size="13" font-weight="normal" fill="#233447">GND</text>
+<text x="584" y="29" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Brighter light, lower resistance</text>
+<path d="M462 65V174H728" fill="none" stroke="#233447" stroke-width="2" stroke-linejoin="round"/>
+<path d="M471 77Q502 153 713 162" fill="none" stroke="#985900" stroke-width="4" stroke-linejoin="round"/>
+<text x="483" y="61" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">High</text>
+<text x="690" y="145" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Low</text>
+<text x="477" y="194" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Dim</text>
+<text x="699" y="194" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Bright</text>
+<text x="585" y="224" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Resistance falls as light increases.</text>
+</g>
+</svg>

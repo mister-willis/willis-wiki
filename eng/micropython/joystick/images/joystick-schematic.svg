@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Joystick — Two axes and a click</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M380 19V221" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<text x="120" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">3.3 V</text>
+<path d="M106 40H134M120 40V59" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<rect x="29" y="59" width="183" height="120" rx="6" fill="white" stroke="#34485a" stroke-width="2"/>
+<text x="111" y="123" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Joystick</text>
+<path d="M120 179V191" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120 191v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="171" y="211" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">AGND</text>
+<text x="120" y="78" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">+</text>
+<text x="120" y="171" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">−</text>
+<text x="226" y="67.0" text-anchor="start" font-size="14" font-weight="normal" fill="#985900">X</text>
+<text x="357" y="67.0" text-anchor="end" font-size="14" font-weight="bold" fill="#985900">GP26</text>
+<path d="M212 76.0H355m-10 -6l10 6 -10 6" fill="none" stroke="#985900" stroke-width="3" stroke-linejoin="round"/>
+<text x="226" y="111.0" text-anchor="start" font-size="14" font-weight="normal" fill="#985900">Y</text>
+<text x="357" y="111.0" text-anchor="end" font-size="14" font-weight="bold" fill="#985900">GP27</text>
+<path d="M212 120.0H355m-10 -6l10 6 -10 6" fill="none" stroke="#985900" stroke-width="3" stroke-linejoin="round"/>
+<text x="226" y="155.0" text-anchor="start" font-size="14" font-weight="normal" fill="#08734b">B</text>
+<text x="357" y="155.0" text-anchor="end" font-size="14" font-weight="bold" fill="#08734b">GP12</text>
+<path d="M212 164.0H355m-10 -6l10 6 -10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Two axes and a click</text>
+<path d="M455 118H665m-10 -6l10 6 -10 6" fill="none" stroke="#985900" stroke-width="3" stroke-linejoin="round"/>
+<path d="M560 182V56l-6 10m6 -10l6 10" fill="none" stroke="#985900" stroke-width="3" stroke-linejoin="round"/>
+<text x="682" y="124" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">X</text>
+<text x="581" y="62" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">Y</text>
+<circle cx="560" cy="118" r="5" fill="#233447"/>
+<text x="549" y="106" text-anchor="end" font-size="14" font-weight="normal" fill="#233447">Center</text>
+<text x="570" y="215" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Press down for B = 0.</text>
+</g>
+</svg>

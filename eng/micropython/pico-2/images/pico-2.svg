@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-162 -39 534 576" width="801" height="864" role="img" aria-labelledby="title desc">
+<title id="title">Raspberry Pi Pico 2 header pinout</title>
+<desc id="desc">Component side, USB at top. Physical pins run down the left and up the right. Each row pairs a header number with its board signal.</desc>
+<!-- Pico 2 datasheet figures 3–4. Board-local units are 0.1 mm. Reuse #pico2 with #parts. Each pin-N origin is a wire endpoint. -->
+<defs id="parts">
+  <linearGradient id="metal"><stop stop-color="#979fa8"/><stop offset=".3" stop-color="#edf1f4"/><stop offset=".8" stop-color="#c3cbd1"/><stop offset="1" stop-color="#858e96"/></linearGradient>
+  <g id="mount"><circle r="13" fill="#d0b55e"/><circle r="10.5" fill="white" stroke="#726739"/></g>
+  <g id="post"><circle r="8.8" fill="#dbdedd" stroke="#87918d"/><rect x="-3.2" y="-3.2" width="6.4" height="6.4" fill="#e4bf5a" stroke="#775a28"/></g>
+</defs>
+<rect x="-162" y="-39" width="534" height="576" rx="12" fill="#f5f8fb"/>
+<g id="pico2">
+  <rect width="210" height="510" rx="5" fill="#087554"/>
+  <rect x="67" y="-13" width="76" height="57" rx="3" fill="url(#metal)" stroke="#535c60"/>
+  <path d="M67 -9H143M67 -5H143M77 2v15h8V2m40 0v15h8V2" stroke="#69747a" stroke-width="2" fill="none"/>
+  <use xlink:href="#mount" x="48" y="40"/><use xlink:href="#mount" x="162" y="40"/>
+  <use xlink:href="#mount" x="48" y="470"/><use xlink:href="#mount" x="162" y="470"/>
+  <rect x="37" y="11" width="15" height="8" rx="1" fill="#e7edce"/><rect x="41" y="11" width="7" height="8" fill="#bbd963"/>
+  <rect x="45" y="102" width="35" height="42" rx="5" fill="url(#metal)" stroke="#183e36"/>
+  <rect x="51" y="111" width="23" height="24" rx="6" fill="#f7f6ed" stroke="#949c98"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">
+    <text x="62" y="97" text-anchor="middle">BOOTSEL</text><text x="35" y="6" font-size="6">LED</text>
+    <text x="105" y="409" font-size="14" text-anchor="middle">Pico 2</text>
+    <text x="105" y="463" text-anchor="middle">DEBUG</text>
+  </g>
+  <rect x="70" y="220" width="70" height="70" rx="2" fill="#101112"/>
+  <rect x="40" y="178" width="31" height="22" rx="2" fill="#252b2b"/>
+  <rect x="141" y="311" width="30" height="20" rx="3" fill="url(#metal)"/>
+  <rect x="76" y="470" width="58" height="37" rx="2" fill="#efece2" stroke="#b4b2ac"/>
+  <path d="M83 504v-22h44v22" stroke="#b8b3a6" stroke-width="4" fill="#797971"/>
+  <path d="M95 488v12m10-12v12m10-12v12" stroke="#e4bf5a" stroke-width="3"/>
+  <use id="pin-1" xlink:href="#post" x="16.1" y="13.7"/>
+  <use id="pin-2" xlink:href="#post" x="16.1" y="39.1"/>
+  <use id="pin-3" xlink:href="#post" x="16.1" y="64.5"/>
+  <use id="pin-4" xlink:href="#post" x="16.1" y="89.9"/>
+  <use id="pin-5" xlink:href="#post" x="16.1" y="115.3"/>
+  <use id="pin-6" xlink:href="#post" x="16.1" y="140.7"/>
+  <use id="pin-7" xlink:href="#post" x="16.1" y="166.1"/>
+  <use id="pin-8" xlink:href="#post" x="16.1" y="191.5"/>
+  <use id="pin-9" xlink:href="#post" x="16.1" y="216.9"/>
+  <use id="pin-10" xlink:href="#post" x="16.1" y="242.3"/>
+  <use id="pin-11" xlink:href="#post" x="16.1" y="267.7"/>
+  <use id="pin-12" xlink:href="#post" x="16.1" y="293.1"/>
+  <use id="pin-13" xlink:href="#post" x="16.1" y="318.5"/>
+  <use id="pin-14" xlink:href="#post" x="16.1" y="343.9"/>
+  <use id="pin-15" xlink:href="#post" x="16.1" y="369.3"/>
+  <use id="pin-16" xlink:href="#post" x="16.1" y="394.7"/>
+  <use id="pin-17" xlink:href="#post" x="16.1" y="420.1"/>
+  <use id="pin-18" xlink:href="#post" x="16.1" y="445.5"/>
+  <use id="pin-19" xlink:href="#post" x="16.1" y="470.9"/>
+  <use id="pin-20" xlink:href="#post" x="16.1" y="496.3"/>
+  <use id="pin-21" xlink:href="#post" x="193.9" y="496.3"/>
+  <use id="pin-22" xlink:href="#post" x="193.9" y="470.9"/>
+  <use id="pin-23" xlink:href="#post" x="193.9" y="445.5"/>
+  <use id="pin-24" xlink:href="#post" x="193.9" y="420.1"/>
+  <use id="pin-25" xlink:href="#post" x="193.9" y="394.7"/>
+  <use id="pin-26" xlink:href="#post" x="193.9" y="369.3"/>
+  <use id="pin-27" xlink:href="#post" x="193.9" y="343.9"/>
+  <use id="pin-28" xlink:href="#post" x="193.9" y="318.5"/>
+  <use id="pin-29" xlink:href="#post" x="193.9" y="293.1"/>
+  <use id="pin-30" xlink:href="#post" x="193.9" y="267.7"/>
+  <use id="pin-31" xlink:href="#post" x="193.9" y="242.3"/>
+  <use id="pin-32" xlink:href="#post" x="193.9" y="216.9"/>
+  <use id="pin-33" xlink:href="#post" x="193.9" y="191.5"/>
+  <use id="pin-34" xlink:href="#post" x="193.9" y="166.1"/>
+  <use id="pin-35" xlink:href="#post" x="193.9" y="140.7"/>
+  <use id="pin-36" xlink:href="#post" x="193.9" y="115.3"/>
+  <use id="pin-37" xlink:href="#post" x="193.9" y="89.9"/>
+  <use id="pin-38" xlink:href="#post" x="193.9" y="64.5"/>
+  <use id="pin-39" xlink:href="#post" x="193.9" y="39.1"/>
+  <use id="pin-40" xlink:href="#post" x="193.9" y="13.7"/>
+</g>
+<g id="labels" font-family="Arial,sans-serif" font-size="16" font-weight="bold">
+  <g transform="translate(0 13.7)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">1</text>
+    <text x="-51" y="5.6" text-anchor="end">GP0</text>
+  </g>
+  <g transform="translate(0 39.1)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">2</text>
+    <text x="-51" y="5.6" text-anchor="end">GP1</text>
+  </g>
+  <g transform="translate(0 64.5)" fill="#293744">
+    <path d="M-39 0H-1" stroke="#293744" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">3</text>
+    <text x="-51" y="5.6" text-anchor="end">GND</text>
+  </g>
+  <g transform="translate(0 89.9)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">4</text>
+    <text x="-51" y="5.6" text-anchor="end">GP2</text>
+  </g>
+  <g transform="translate(0 115.3)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">5</text>
+    <text x="-51" y="5.6" text-anchor="end">GP3</text>
+  </g>
+  <g transform="translate(0 140.7)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">6</text>
+    <text x="-51" y="5.6" text-anchor="end">GP4</text>
+  </g>
+  <g transform="translate(0 166.1)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">7</text>
+    <text x="-51" y="5.6" text-anchor="end">GP5</text>
+  </g>
+  <g transform="translate(0 191.5)" fill="#293744">
+    <path d="M-39 0H-1" stroke="#293744" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">8</text>
+    <text x="-51" y="5.6" text-anchor="end">GND</text>
+  </g>
+  <g transform="translate(0 216.9)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">9</text>
+    <text x="-51" y="5.6" text-anchor="end">GP6</text>
+  </g>
+  <g transform="translate(0 242.3)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">10</text>
+    <text x="-51" y="5.6" text-anchor="end">GP7</text>
+  </g>
+  <g transform="translate(0 267.7)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">11</text>
+    <text x="-51" y="5.6" text-anchor="end">GP8</text>
+  </g>
+  <g transform="translate(0 293.1)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">12</text>
+    <text x="-51" y="5.6" text-anchor="end">GP9</text>
+  </g>
+  <g transform="translate(0 318.5)" fill="#293744">
+    <path d="M-39 0H-1" stroke="#293744" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">13</text>
+    <text x="-51" y="5.6" text-anchor="end">GND</text>
+  </g>
+  <g transform="translate(0 343.9)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">14</text>
+    <text x="-51" y="5.6" text-anchor="end">GP10</text>
+  </g>
+  <g transform="translate(0 369.3)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">15</text>
+    <text x="-51" y="5.6" text-anchor="end">GP11</text>
+  </g>
+  <g transform="translate(0 394.7)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">16</text>
+    <text x="-51" y="5.6" text-anchor="end">GP12</text>
+  </g>
+  <g transform="translate(0 420.1)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">17</text>
+    <text x="-51" y="5.6" text-anchor="end">GP13</text>
+  </g>
+  <g transform="translate(0 445.5)" fill="#293744">
+    <path d="M-39 0H-1" stroke="#293744" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">18</text>
+    <text x="-51" y="5.6" text-anchor="end">GND</text>
+  </g>
+  <g transform="translate(0 470.9)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">19</text>
+    <text x="-51" y="5.6" text-anchor="end">GP14</text>
+  </g>
+  <g transform="translate(0 496.3)" fill="#12604d">
+    <path d="M-39 0H-1" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="-38" y="-10" width="34" height="20" rx="5"/>
+    <text x="-21" y="5.4" text-anchor="middle" fill="white" font-size="15">20</text>
+    <text x="-51" y="5.6" text-anchor="end">GP15</text>
+  </g>
+  <g transform="translate(0 496.3)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">21</text>
+    <text x="261" y="5.6" text-anchor="start">GP16</text>
+  </g>
+  <g transform="translate(0 470.9)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">22</text>
+    <text x="261" y="5.6" text-anchor="start">GP17</text>
+  </g>
+  <g transform="translate(0 445.5)" fill="#293744">
+    <path d="M249 0H211" stroke="#293744" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">23</text>
+    <text x="261" y="5.6" text-anchor="start">GND</text>
+  </g>
+  <g transform="translate(0 420.1)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">24</text>
+    <text x="261" y="5.6" text-anchor="start">GP18</text>
+  </g>
+  <g transform="translate(0 394.7)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">25</text>
+    <text x="261" y="5.6" text-anchor="start">GP19</text>
+  </g>
+  <g transform="translate(0 369.3)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">26</text>
+    <text x="261" y="5.6" text-anchor="start">GP20</text>
+  </g>
+  <g transform="translate(0 343.9)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">27</text>
+    <text x="261" y="5.6" text-anchor="start">GP21</text>
+  </g>
+  <g transform="translate(0 318.5)" fill="#293744">
+    <path d="M249 0H211" stroke="#293744" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">28</text>
+    <text x="261" y="5.6" text-anchor="start">GND</text>
+  </g>
+  <g transform="translate(0 293.1)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">29</text>
+    <text x="261" y="5.6" text-anchor="start">GP22</text>
+  </g>
+  <g transform="translate(0 267.7)" fill="#694091">
+    <path d="M249 0H211" stroke="#694091" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">30</text>
+    <text x="261" y="5.6" text-anchor="start">RUN</text>
+  </g>
+  <g transform="translate(0 242.3)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">31</text>
+    <text x="261" y="5.6" text-anchor="start">GP26</text>
+  </g>
+  <g transform="translate(0 216.9)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">32</text>
+    <text x="261" y="5.6" text-anchor="start">GP27</text>
+  </g>
+  <g transform="translate(0 191.5)" fill="#293744">
+    <path d="M249 0H211" stroke="#293744" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">33</text>
+    <text x="261" y="5.6" text-anchor="start">AGND</text>
+  </g>
+  <g transform="translate(0 166.1)" fill="#12604d">
+    <path d="M249 0H211" stroke="#12604d" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">34</text>
+    <text x="261" y="5.6" text-anchor="start">GP28</text>
+  </g>
+  <g transform="translate(0 140.7)" fill="#694091">
+    <path d="M249 0H211" stroke="#694091" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">35</text>
+    <text x="261" y="5.6" text-anchor="start">ADC_VREF</text>
+  </g>
+  <g transform="translate(0 115.3)" fill="#ac392b">
+    <path d="M249 0H211" stroke="#ac392b" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">36</text>
+    <text x="261" y="5.6" text-anchor="start">3V3(OUT)</text>
+  </g>
+  <g transform="translate(0 89.9)" fill="#694091">
+    <path d="M249 0H211" stroke="#694091" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">37</text>
+    <text x="261" y="5.6" text-anchor="start">3V3_EN</text>
+  </g>
+  <g transform="translate(0 64.5)" fill="#293744">
+    <path d="M249 0H211" stroke="#293744" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">38</text>
+    <text x="261" y="5.6" text-anchor="start">GND</text>
+  </g>
+  <g transform="translate(0 39.1)" fill="#ac392b">
+    <path d="M249 0H211" stroke="#ac392b" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">39</text>
+    <text x="261" y="5.6" text-anchor="start">VSYS</text>
+  </g>
+  <g transform="translate(0 13.7)" fill="#ac392b">
+    <path d="M249 0H211" stroke="#ac392b" stroke-width="1.4"/>
+    <rect x="214" y="-10" width="34" height="20" rx="5"/>
+    <text x="231" y="5.4" text-anchor="middle" fill="white" font-size="15">40</text>
+    <text x="261" y="5.6" text-anchor="start">VBUS</text>
+  </g>
+</g>
+</svg>

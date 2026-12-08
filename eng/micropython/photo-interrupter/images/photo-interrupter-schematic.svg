@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Photo gate module and light across the slot</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M380 20V220" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<text x="180" y="31" text-anchor="middle" font-size="16" font-weight="bold" fill="#a72727">3.3 V</text>
+<path d="M166 42H194M180 42V68" fill="none" stroke="#af2929" stroke-width="3" stroke-linejoin="round"/>
+<rect x="87" y="68" width="186" height="106" rx="6" fill="white" stroke="#34485a" stroke-width="2"/>
+<text x="180" y="87" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">+</text>
+<text x="180" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Photo gate</text>
+<text x="180" y="168" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">−</text>
+<text x="258" y="109" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">S</text>
+<path d="M180 174V187" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M180 187v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="216" y="208" text-anchor="start" font-size="14" font-weight="normal" fill="#233447">GND</text>
+<path d="M273 121H355" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="316" y="107" text-anchor="middle" font-size="16" font-weight="bold" fill="#08734b">GP12</text>
+<path d="M342 114L355 121L342 128" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Light across the slot</text>
+<text x="570" y="213" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">A card blocks the beam</text>
+<path d="M449 99V168H693V99" fill="none" stroke="#34485a" stroke-width="28" stroke-linejoin="round"/>
+<path d="M463 105H564" fill="none" stroke="#b13a45" stroke-width="4" stroke-linejoin="round"/>
+<path d="M576 105H679" fill="none" stroke="#c1cdd8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="564" y="57" width="12" height="87" rx="6" fill="#a86517" stroke="none" stroke-width="2"/>
+<text x="598" y="76" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Card</text>
+<text x="449" y="74" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Emitter</text>
+<text x="691" y="74" text-anchor="middle" font-size="14" font-weight="normal" fill="#233447">Receiver</text>
+</g>
+</svg>

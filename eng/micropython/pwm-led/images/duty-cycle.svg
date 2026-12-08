@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 304" width="760" height="304">
+  <title>PWM at 1,000 Hz</title>
+  <desc>Each row shows three one-millisecond cycles. The high times are 0.25, 0.50 and 0.75 milliseconds per cycle.</desc>
+  <rect width="760" height="304" rx="14" fill="#f5f8fb"/>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#233447">
+    <g font-weight="bold" text-anchor="middle">
+      <text x="62" y="30">Duty cycle</text>
+      <text x="62" y="82">25%</text><text x="62" y="155">50%</text><text x="62" y="228">75%</text>
+      <text x="272" y="28">1 cycle = 1 ms</text>
+    </g>
+    <path d="M180 33V44 M180 39H364 M364 33V44" stroke="#42596b" stroke-width="2" fill="none"/>
+    <path d="M180 45V259 M364 45V259 M548 45V259 M732 45V259" stroke="#9bafbf" stroke-dasharray="4 4"/>
+    <g text-anchor="end" font-size="14">
+      <text x="165" y="61">High</text><text x="165" y="103">Low</text>
+      <text x="165" y="134">High</text><text x="165" y="176">Low</text>
+      <text x="165" y="207">High</text><text x="165" y="249">Low</text>
+    </g>
+    <g fill="#e4d6f5">
+      <path d="M180 98V56h46v42z M364 98V56h46v42z M548 98V56h46v42z"/>
+      <path d="M180 171V129h92v42z M364 171V129h92v42z M548 171V129h92v42z"/>
+      <path d="M180 244V202h138v42z M364 244V202h138v42z M548 244V202h138v42z"/>
+    </g>
+    <g stroke="#7736af" fill="none" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M180 98V56H226V98H364V56H410V98H548V56H594V98H732"/>
+      <path d="M180 171V129H272V171H364V129H456V171H548V129H640V171H732"/>
+      <path d="M180 244V202H318V244H364V202H502V244H548V202H686V244H732"/>
+    </g>
+    <text x="25" y="284" font-weight="bold">Time (ms)</text>
+    <g text-anchor="middle">
+      <text x="180" y="284">0</text><text x="364" y="284">1</text><text x="548" y="284">2</text><text x="732" y="284">3</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Crossed transmit and receive lines with a shared ground</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<rect x="48" y="45" width="172" height="160" rx="6" fill="white" stroke="#233447" stroke-width="2"/>
+<rect x="540" y="45" width="172" height="160" rx="6" fill="white" stroke="#233447" stroke-width="2"/>
+<text x="134" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Pico A</text>
+<text x="626" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Pico B</text>
+<text x="134" y="83" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GP0 · TX</text>
+<text x="626" y="83" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GP0 · TX</text>
+<path d="M220 78H316L444 125H540m-10 -6l10 6 -10 6" fill="none" stroke="#195db3" stroke-width="3" stroke-linejoin="round"/>
+<text x="134" y="130" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GP1 · RX</text>
+<text x="626" y="130" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GP1 · RX</text>
+<path d="M540 78H444L316 125H220" fill="none" stroke="#f5f8fb" stroke-width="10"/>
+<path d="M540 78H444L316 125H220m10 -6l-10 6 10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="134" y="179" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GND</text>
+<text x="626" y="179" text-anchor="middle" font-size="16" font-weight="normal" fill="#233447">GND</text>
+<path d="M220 174H540" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="268" y="67" text-anchor="middle" font-size="15" font-weight="normal" fill="#195db3">A sends</text>
+<text x="492" y="67" text-anchor="middle" font-size="15" font-weight="normal" fill="#08734b">B sends</text>
+<text x="380" y="199" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Shared ground</text>
+</g>
+</svg>

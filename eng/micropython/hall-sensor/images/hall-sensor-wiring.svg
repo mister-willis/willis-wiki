@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1170 660" width="1170" height="660">
+<title>Hall Effect Sensor wiring</title>
+<defs id="parts">
+  <linearGradient id="metal"><stop stop-color="#979fa8"/><stop offset=".3" stop-color="#edf1f4"/><stop offset=".8" stop-color="#c3cbd1"/><stop offset="1" stop-color="#858e96"/></linearGradient>
+  <g id="mount"><circle r="13" fill="#d0b55e"/><circle r="10.5" fill="white" stroke="#726739"/></g>
+  <g id="post"><circle r="8.8" fill="#dbdedd" stroke="#87918d"/><rect x="-3.2" y="-3.2" width="6.4" height="6.4" fill="#e4bf5a" stroke="#775a28"/></g>
+</defs>
+<rect width="1170" height="660" rx="14" fill="#f6f8fa"/>
+<g transform="translate(55 60)"><g id="pico2">
+  <rect width="210" height="510" rx="5" fill="#087554"/>
+  <rect x="67" y="-13" width="76" height="57" rx="3" fill="url(#metal)" stroke="#535c60"/>
+  <path d="M67 -9H143M67 -5H143M77 2v15h8V2m40 0v15h8V2" stroke="#69747a" stroke-width="2" fill="none"/>
+  <use xlink:href="#mount" x="48" y="40"/><use xlink:href="#mount" x="162" y="40"/>
+  <use xlink:href="#mount" x="48" y="470"/><use xlink:href="#mount" x="162" y="470"/>
+  <rect x="37" y="11" width="15" height="8" rx="1" fill="#e7edce"/><rect x="41" y="11" width="7" height="8" fill="#bbd963"/>
+  <rect x="45" y="102" width="35" height="42" rx="5" fill="url(#metal)" stroke="#183e36"/>
+  <rect x="51" y="111" width="23" height="24" rx="6" fill="#f7f6ed" stroke="#949c98"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">
+    <text x="62" y="97" text-anchor="middle">BOOTSEL</text><text x="35" y="6" font-size="6">LED</text>
+    <text x="105" y="409" font-size="14" text-anchor="middle">Pico 2</text>
+    <text x="105" y="463" text-anchor="middle">DEBUG</text>
+  </g>
+  <rect x="70" y="220" width="70" height="70" rx="2" fill="#101112"/>
+  <rect x="40" y="178" width="31" height="22" rx="2" fill="#252b2b"/>
+  <rect x="141" y="311" width="30" height="20" rx="3" fill="url(#metal)"/>
+  <rect x="76" y="470" width="58" height="37" rx="2" fill="#efece2" stroke="#b4b2ac"/>
+  <path d="M83 504v-22h44v22" stroke="#b8b3a6" stroke-width="4" fill="#797971"/>
+  <path d="M95 488v12m10-12v12m10-12v12" stroke="#e4bf5a" stroke-width="3"/>
+  <use id="pin-1" xlink:href="#post" x="16.1" y="13.7"/>
+  <use id="pin-2" xlink:href="#post" x="16.1" y="39.1"/>
+  <use id="pin-3" xlink:href="#post" x="16.1" y="64.5"/>
+  <use id="pin-4" xlink:href="#post" x="16.1" y="89.9"/>
+  <use id="pin-5" xlink:href="#post" x="16.1" y="115.3"/>
+  <use id="pin-6" xlink:href="#post" x="16.1" y="140.7"/>
+  <use id="pin-7" xlink:href="#post" x="16.1" y="166.1"/>
+  <use id="pin-8" xlink:href="#post" x="16.1" y="191.5"/>
+  <use id="pin-9" xlink:href="#post" x="16.1" y="216.9"/>
+  <use id="pin-10" xlink:href="#post" x="16.1" y="242.3"/>
+  <use id="pin-11" xlink:href="#post" x="16.1" y="267.7"/>
+  <use id="pin-12" xlink:href="#post" x="16.1" y="293.1"/>
+  <use id="pin-13" xlink:href="#post" x="16.1" y="318.5"/>
+  <use id="pin-14" xlink:href="#post" x="16.1" y="343.9"/>
+  <use id="pin-15" xlink:href="#post" x="16.1" y="369.3"/>
+  <use id="pin-16" xlink:href="#post" x="16.1" y="394.7"/>
+  <use id="pin-17" xlink:href="#post" x="16.1" y="420.1"/>
+  <use id="pin-18" xlink:href="#post" x="16.1" y="445.5"/>
+  <use id="pin-19" xlink:href="#post" x="16.1" y="470.9"/>
+  <use id="pin-20" xlink:href="#post" x="16.1" y="496.3"/>
+  <use id="pin-21" xlink:href="#post" x="193.9" y="496.3"/>
+  <use id="pin-22" xlink:href="#post" x="193.9" y="470.9"/>
+  <use id="pin-23" xlink:href="#post" x="193.9" y="445.5"/>
+  <use id="pin-24" xlink:href="#post" x="193.9" y="420.1"/>
+  <use id="pin-25" xlink:href="#post" x="193.9" y="394.7"/>
+  <use id="pin-26" xlink:href="#post" x="193.9" y="369.3"/>
+  <use id="pin-27" xlink:href="#post" x="193.9" y="343.9"/>
+  <use id="pin-28" xlink:href="#post" x="193.9" y="318.5"/>
+  <use id="pin-29" xlink:href="#post" x="193.9" y="293.1"/>
+  <use id="pin-30" xlink:href="#post" x="193.9" y="267.7"/>
+  <use id="pin-31" xlink:href="#post" x="193.9" y="242.3"/>
+  <use id="pin-32" xlink:href="#post" x="193.9" y="216.9"/>
+  <use id="pin-33" xlink:href="#post" x="193.9" y="191.5"/>
+  <use id="pin-34" xlink:href="#post" x="193.9" y="166.1"/>
+  <use id="pin-35" xlink:href="#post" x="193.9" y="140.7"/>
+  <use id="pin-36" xlink:href="#post" x="193.9" y="115.3"/>
+  <use id="pin-37" xlink:href="#post" x="193.9" y="89.9"/>
+  <use id="pin-38" xlink:href="#post" x="193.9" y="64.5"/>
+  <use id="pin-39" xlink:href="#post" x="193.9" y="39.1"/>
+  <use id="pin-40" xlink:href="#post" x="193.9" y="13.7"/>
+</g>
+</g>
+<g transform="translate(509 283)"><g id="logic-converter">
+<rect x="0" y="0" width="133.3" height="160.5" rx="5" fill="#af1823" stroke="none" stroke-width="2"/>
+<rect x="58" y="7.75" width="17" height="18" rx="2" fill="#111316" stroke="#bdc7cd" stroke-width="2"/>
+<rect x="5.85" y="6.75" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-1" cx="15.85" cy="16.75" r="5" fill="#f7c458"/>
+<text x="41" y="20.15" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">LV1</text>
+<rect x="107.45" y="6.75" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-1" cx="117.45" cy="16.75" r="5" fill="#f7c458"/>
+<text x="92" y="20.15" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">HV1</text>
+<rect x="58" y="33.15" width="17" height="18" rx="2" fill="#111316" stroke="#bdc7cd" stroke-width="2"/>
+<rect x="5.85" y="32.15" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-2" cx="15.85" cy="42.15" r="5" fill="#f7c458"/>
+<text x="41" y="45.55" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">LV2</text>
+<rect x="107.45" y="32.15" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-2" cx="117.45" cy="42.15" r="5" fill="#f7c458"/>
+<text x="92" y="45.55" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">HV2</text>
+<rect x="5.85" y="57.55" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-rail" cx="15.85" cy="67.55" r="5" fill="#f7c458"/>
+<text x="41" y="70.95" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">LV</text>
+<rect x="107.45" y="57.55" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-rail" cx="117.45" cy="67.55" r="5" fill="#f7c458"/>
+<text x="92" y="70.95" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">HV</text>
+<rect x="5.85" y="82.95" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-GND" cx="15.85" cy="92.95" r="5" fill="#f7c458"/>
+<text x="41" y="96.35000000000001" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">GND</text>
+<rect x="107.45" y="82.95" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-GND" cx="117.45" cy="92.95" r="5" fill="#f7c458"/>
+<text x="92" y="96.35000000000001" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">GND</text>
+<rect x="58" y="109.35" width="17" height="18" rx="2" fill="#111316" stroke="#bdc7cd" stroke-width="2"/>
+<rect x="5.85" y="108.35" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-3" cx="15.85" cy="118.35" r="5" fill="#f7c458"/>
+<text x="41" y="121.75" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">LV3</text>
+<rect x="107.45" y="108.35" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-3" cx="117.45" cy="118.35" r="5" fill="#f7c458"/>
+<text x="92" y="121.75" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">HV3</text>
+<rect x="58" y="134.75" width="17" height="18" rx="2" fill="#111316" stroke="#bdc7cd" stroke-width="2"/>
+<rect x="5.85" y="133.75" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="LV-4" cx="15.85" cy="143.75" r="5" fill="#f7c458"/>
+<text x="41" y="147.15" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">LV4</text>
+<rect x="107.45" y="133.75" width="20" height="20" rx="2" fill="#15181b" stroke="none" stroke-width="2"/>
+<circle id="HV-4" cx="117.45" cy="143.75" r="5" fill="#f7c458"/>
+<text x="92" y="147.15" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10" fill="white">HV4</text>
+</g>
+</g>
+<g transform="translate(824 215)"><g id="hall-sensor">
+<rect x="0" y="0" width="300" height="200" rx="10" fill="#202123" stroke="none" stroke-width="2"/>
+<rect x="7" y="7" width="286" height="186" rx="6" fill="none" stroke="#b8bdba" stroke-width="2"/>
+<circle cx="38" cy="38" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="38" cy="162" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="262" cy="38" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="262" cy="162" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<path id="hall-sensor-ground" d="M-40 74.6H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="61.9" width="25" height="25.4" rx="3" fill="#101114" stroke="#505052" stroke-width="2"/>
+<text x="64" y="80.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">−</text>
+<path id="hall-sensor-power" d="M-40 100.0H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="87.3" width="25" height="25.4" rx="3" fill="#cf362c" stroke="#505052" stroke-width="2"/>
+<text x="64" y="106.0" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">+</text>
+<path id="hall-sensor-signal" d="M-40 125.4H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="112.7" width="25" height="25.4" rx="3" fill="#f8c51c" stroke="#505052" stroke-width="2"/>
+<text x="64" y="131.4" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">S</text>
+<text x="148" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="12" fill="white">Hall Sensor</text>
+<text x="148" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="#ffd045">keyestudio</text>
+<rect x="94" y="88" width="34" height="24" rx="1" fill="#555" stroke="#bdc7cd" stroke-width="2"/>
+<path d="M160 82H218" fill="none" stroke="#bdc7cd" stroke-width="4" stroke-linecap="round"/>
+<path d="M160 100H218" fill="none" stroke="#bdc7cd" stroke-width="4" stroke-linecap="round"/>
+<path d="M160 118H218" fill="none" stroke="#bdc7cd" stroke-width="4" stroke-linecap="round"/>
+<rect x="200" y="65" width="48" height="70" rx="10" fill="#101113" stroke="#50555b" stroke-width="2"/>
+<text x="224" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="12" fill="#bbb">Hall</text>
+</g>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M248.9 73.7 H704 V73.7 H704" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-40" data-to="split" d="M248.9 73.7 H704 V73.7 H704" stroke="#ce2734" stroke-width="7"/>
+</g>
+<circle cx="248.9" cy="73.7" r="6" fill="#ce2734"/>
+<circle cx="704" cy="73.7" r="6" fill="#ce2734"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M704 73.7 H754 V315.0 H784.0" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-split" data-to="hall-sensor-power" d="M704 73.7 H754 V315.0 H784.0" stroke="#ce2734" stroke-width="7"/>
+</g>
+<circle cx="704" cy="73.7" r="6" fill="#ce2734"/>
+<rect x="762.0" y="306.0" width="48" height="18" rx="3" fill="#31343a"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M626.45 350.55 H704 V73.7 H704" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-HV-rail" data-to="split" d="M626.45 350.55 H704 V73.7 H704" stroke="#ce2734" stroke-width="7"/>
+</g>
+<circle cx="626.45" cy="350.55" r="6" fill="#ce2734"/>
+<circle cx="704" cy="73.7" r="6" fill="#ce2734"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M248.9 124.5 H455 V375.95 H524.85" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-38" data-to="LV-GND" d="M248.9 124.5 H455 V375.95 H524.85" stroke="#20252b" stroke-width="7"/>
+</g>
+<circle cx="248.9" cy="124.5" r="6" fill="#20252b"/>
+<circle cx="524.85" cy="375.95" r="6" fill="#20252b"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M248.9 175.3 H429 V350.55 H524.85" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-36" data-to="LV-rail" d="M248.9 175.3 H429 V350.55 H524.85" stroke="#ce2734" stroke-width="7"/>
+</g>
+<circle cx="248.9" cy="175.3" r="6" fill="#ce2734"/>
+<circle cx="524.85" cy="350.55" r="6" fill="#ce2734"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M248.9 505.5 H733 V289.6 H784.0" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-23" data-to="hall-sensor-ground" d="M248.9 505.5 H733 V289.6 H784.0" stroke="#20252b" stroke-width="7"/>
+</g>
+<circle cx="248.9" cy="505.5" r="6" fill="#20252b"/>
+<rect x="762.0" y="280.6" width="48" height="18" rx="3" fill="#31343a"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M71.1 454.7 H35 V605 H399 V299.75 H524.85" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-16" data-to="LV-1" d="M71.1 454.7 H35 V605 H399 V299.75 H524.85" stroke="#09804c" stroke-width="7"/>
+</g>
+<circle cx="71.1" cy="454.7" r="6" fill="#09804c"/>
+<circle cx="524.85" cy="299.75" r="6" fill="#09804c"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M626.45 299.75 H663 V340.4 H784.0" stroke="#f6f8fa" stroke-width="14"/>
+<path id="wire-HV-1" data-to="hall-sensor-signal" d="M626.45 299.75 H663 V340.4 H784.0" stroke="#09804c" stroke-width="7"/>
+</g>
+<circle cx="626.45" cy="299.75" r="6" fill="#09804c"/>
+<rect x="762.0" y="331.4" width="48" height="18" rx="3" fill="#31343a"/>
+<circle cx="704" cy="73.7" r="10" fill="#a51d2c"/>
+<text x="643" y="51" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">5 V splitter</text>
+<text x="486" y="267" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#233447">LV   ·   BOB-12009   ·   HV</text>
+<text x="277" y="63.7" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">40 · VBUS</text>
+<text x="277" y="114.5" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">38 · GND</text>
+<text x="277" y="165.3" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">36 · 3V3(OUT)</text>
+<text x="277" y="495.5" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">23 · GND</text>
+<text x="84" y="597" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#233447">16 · GP12</text>
+</svg>

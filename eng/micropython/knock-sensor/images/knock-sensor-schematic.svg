@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+<title>Knock sensor — Count the first falling edge</title>
+<rect x="0" y="0" width="760" height="240" rx="13" fill="#f5f8fb" stroke="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+<path d="M410 14V226" fill="none" stroke="#c3d1db" stroke-width="2" stroke-linejoin="round"/>
+<rect x="14" y="80" width="129" height="95" rx="6" fill="white" stroke="#233447" stroke-width="2"/>
+<text x="78" y="132" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Knock sensor</text>
+<path d="M78 80V55H198V80M66 55H90" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<text x="133" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">5 V</text>
+<rect x="180" y="80" width="116" height="95" rx="6" fill="white" stroke="#233447" stroke-width="2"/>
+<text x="198" y="99" text-anchor="middle" font-size="13" font-weight="normal" fill="#233447">HV</text>
+<text x="278" y="99" text-anchor="middle" font-size="13" font-weight="normal" fill="#233447">LV</text>
+<text x="238" y="130" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Level</text>
+<text x="238" y="149" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">converter</text>
+<path d="M278 80V55M265 55H291" fill="none" stroke="#ad2836" stroke-width="3" stroke-linejoin="round"/>
+<text x="278" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#ad2836">3.3 V</text>
+<path d="M78 175V190H238V175" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M158 190v12m-14 0h28m-23 6h18m-13 6h8" fill="none" stroke="#33485b" stroke-width="3" stroke-linejoin="round"/>
+<text x="217" y="217" text-anchor="middle" font-size="13" font-weight="normal" fill="#233447">GND</text>
+<path d="M143 130H180m-10 -6l10 6 -10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M296 130H388m-10 -6l10 6 -10 6" fill="none" stroke="#08734b" stroke-width="3" stroke-linejoin="round"/>
+<text x="348" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#08734b">GP12</text>
+<text x="161" y="121" text-anchor="middle" font-size="12" font-weight="normal" fill="#08734b">S</text>
+<text x="584" y="29" text-anchor="middle" font-size="17" font-weight="bold" fill="#233447">Count the first falling edge</text>
+<rect x="495" y="58" width="158" height="116" rx="6" fill="#d8e9ed" stroke="none" stroke-width="2"/>
+<path d="M446 75H495V155H510V75H526V155H537V75H564V155H575V75H715" fill="none" stroke="#08734b" stroke-width="4" stroke-linejoin="round"/>
+<text x="574" y="192" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">150 ms</text>
+<circle cx="495" cy="75" r="5" fill="#233447"/>
+<text x="585" y="224" text-anchor="middle" font-size="15" font-weight="normal" fill="#233447">Ignore extra edges in the shaded interval.</text>
+</g>
+</svg>

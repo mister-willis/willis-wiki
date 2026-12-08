@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 850 632" width="850" height="632">
+<title>Pico 2 to tilt switch</title>
+<desc>38 GND to negative, 36 3V3 OUT to positive, 16 GP12 to signal.</desc>
+<defs id="parts">
+  <linearGradient id="metal"><stop stop-color="#979fa8"/><stop offset=".3" stop-color="#edf1f4"/><stop offset=".8" stop-color="#c3cbd1"/><stop offset="1" stop-color="#858e96"/></linearGradient>
+  <g id="mount"><circle r="13" fill="#d0b55e"/><circle r="10.5" fill="white" stroke="#726739"/></g>
+  <g id="post"><circle r="8.8" fill="#dbdedd" stroke="#87918d"/><rect x="-3.2" y="-3.2" width="6.4" height="6.4" fill="#e4bf5a" stroke="#775a28"/></g>
+</defs>
+<rect width="850" height="632" fill="#f6f8fa" rx="14"/>
+<g transform="translate(65 55)"><g id="pico2">
+  <rect width="210" height="510" rx="5" fill="#087554"/>
+  <rect x="67" y="-13" width="76" height="57" rx="3" fill="url(#metal)" stroke="#535c60"/>
+  <path d="M67 -9H143M67 -5H143M77 2v15h8V2m40 0v15h8V2" stroke="#69747a" stroke-width="2" fill="none"/>
+  <use xlink:href="#mount" x="48" y="40"/><use xlink:href="#mount" x="162" y="40"/>
+  <use xlink:href="#mount" x="48" y="470"/><use xlink:href="#mount" x="162" y="470"/>
+  <rect x="37" y="11" width="15" height="8" rx="1" fill="#e7edce"/><rect x="41" y="11" width="7" height="8" fill="#bbd963"/>
+  <rect x="45" y="102" width="35" height="42" rx="5" fill="url(#metal)" stroke="#183e36"/>
+  <rect x="51" y="111" width="23" height="24" rx="6" fill="#f7f6ed" stroke="#949c98"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">
+    <text x="62" y="97" text-anchor="middle">BOOTSEL</text><text x="35" y="6" font-size="6">LED</text>
+    <text x="105" y="409" font-size="14" text-anchor="middle">Pico 2</text>
+    <text x="105" y="463" text-anchor="middle">DEBUG</text>
+  </g>
+  <rect x="70" y="220" width="70" height="70" rx="2" fill="#101112"/>
+  <rect x="40" y="178" width="31" height="22" rx="2" fill="#252b2b"/>
+  <rect x="141" y="311" width="30" height="20" rx="3" fill="url(#metal)"/>
+  <rect x="76" y="470" width="58" height="37" rx="2" fill="#efece2" stroke="#b4b2ac"/>
+  <path d="M83 504v-22h44v22" stroke="#b8b3a6" stroke-width="4" fill="#797971"/>
+  <path d="M95 488v12m10-12v12m10-12v12" stroke="#e4bf5a" stroke-width="3"/>
+  <use id="pin-1" xlink:href="#post" x="16.1" y="13.7"/>
+  <use id="pin-2" xlink:href="#post" x="16.1" y="39.1"/>
+  <use id="pin-3" xlink:href="#post" x="16.1" y="64.5"/>
+  <use id="pin-4" xlink:href="#post" x="16.1" y="89.9"/>
+  <use id="pin-5" xlink:href="#post" x="16.1" y="115.3"/>
+  <use id="pin-6" xlink:href="#post" x="16.1" y="140.7"/>
+  <use id="pin-7" xlink:href="#post" x="16.1" y="166.1"/>
+  <use id="pin-8" xlink:href="#post" x="16.1" y="191.5"/>
+  <use id="pin-9" xlink:href="#post" x="16.1" y="216.9"/>
+  <use id="pin-10" xlink:href="#post" x="16.1" y="242.3"/>
+  <use id="pin-11" xlink:href="#post" x="16.1" y="267.7"/>
+  <use id="pin-12" xlink:href="#post" x="16.1" y="293.1"/>
+  <use id="pin-13" xlink:href="#post" x="16.1" y="318.5"/>
+  <use id="pin-14" xlink:href="#post" x="16.1" y="343.9"/>
+  <use id="pin-15" xlink:href="#post" x="16.1" y="369.3"/>
+  <use id="pin-16" xlink:href="#post" x="16.1" y="394.7"/>
+  <use id="pin-17" xlink:href="#post" x="16.1" y="420.1"/>
+  <use id="pin-18" xlink:href="#post" x="16.1" y="445.5"/>
+  <use id="pin-19" xlink:href="#post" x="16.1" y="470.9"/>
+  <use id="pin-20" xlink:href="#post" x="16.1" y="496.3"/>
+  <use id="pin-21" xlink:href="#post" x="193.9" y="496.3"/>
+  <use id="pin-22" xlink:href="#post" x="193.9" y="470.9"/>
+  <use id="pin-23" xlink:href="#post" x="193.9" y="445.5"/>
+  <use id="pin-24" xlink:href="#post" x="193.9" y="420.1"/>
+  <use id="pin-25" xlink:href="#post" x="193.9" y="394.7"/>
+  <use id="pin-26" xlink:href="#post" x="193.9" y="369.3"/>
+  <use id="pin-27" xlink:href="#post" x="193.9" y="343.9"/>
+  <use id="pin-28" xlink:href="#post" x="193.9" y="318.5"/>
+  <use id="pin-29" xlink:href="#post" x="193.9" y="293.1"/>
+  <use id="pin-30" xlink:href="#post" x="193.9" y="267.7"/>
+  <use id="pin-31" xlink:href="#post" x="193.9" y="242.3"/>
+  <use id="pin-32" xlink:href="#post" x="193.9" y="216.9"/>
+  <use id="pin-33" xlink:href="#post" x="193.9" y="191.5"/>
+  <use id="pin-34" xlink:href="#post" x="193.9" y="166.1"/>
+  <use id="pin-35" xlink:href="#post" x="193.9" y="140.7"/>
+  <use id="pin-36" xlink:href="#post" x="193.9" y="115.3"/>
+  <use id="pin-37" xlink:href="#post" x="193.9" y="89.9"/>
+  <use id="pin-38" xlink:href="#post" x="193.9" y="64.5"/>
+  <use id="pin-39" xlink:href="#post" x="193.9" y="39.1"/>
+  <use id="pin-40" xlink:href="#post" x="193.9" y="13.7"/>
+</g>
+</g>
+<g transform="translate(520 218)"><g id="tilt-switch">
+<rect x="0" y="0" width="300" height="200" rx="10" fill="#202123" stroke="none" stroke-width="2"/>
+<rect x="7" y="7" width="286" height="186" rx="6" fill="none" stroke="#b8bdba" stroke-width="2"/>
+<circle cx="38" cy="38" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="38" cy="162" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="262" cy="38" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<circle cx="262" cy="162" r="15" fill="#fff" stroke="#c4cad0" stroke-width="2"/>
+<path id="tilt-switch-ground" d="M-40 74.6H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="61.9" width="25" height="25.4" rx="3" fill="#101114" stroke="#505052" stroke-width="2"/>
+<text x="64" y="80.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">−</text>
+<path id="tilt-switch-power" d="M-40 100.0H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="87.3" width="25" height="25.4" rx="3" fill="#cf362c" stroke="#505052" stroke-width="2"/>
+<text x="64" y="106.0" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">+</text>
+<path id="tilt-switch-signal" d="M-40 125.4H44" stroke="#d5af51" stroke-width="6.4"/>
+<rect x="8" y="112.7" width="25" height="25.4" rx="3" fill="#f8c51c" stroke="#505052" stroke-width="2"/>
+<text x="64" y="131.4" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="white">S</text>
+<text x="148" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="12" fill="white">Tilt Switch</text>
+<text x="148" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="#ffd045">keyestudio</text>
+<rect x="93" y="86" width="72" height="27" rx="1" fill="#16171b" stroke="#bdc7cd" stroke-width="2"/>
+<circle cx="190" cy="100" r="33" fill="#787d82" stroke="#d5dbde" stroke-width="2"/>
+<circle cx="190" cy="100" r="28" fill="#cad0d1" stroke="#9da6ac" stroke-width="2"/>
+<circle cx="183" cy="92" r="11" fill="#e3e6e8" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="62" r="6" fill="#eeeacf" stroke="none" stroke-width="2"/>
+</g>
+</g>
+<g fill="none" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path id="wire-38" d="M258.9 119.5 H446 V292.6 H480.0" stroke="#20252b"/><circle cx="258.9" cy="119.5" r="7" fill="#20252b"/>
+<rect x="458.0" y="283.6" width="48" height="18" rx="3" fill="#31343a"/>
+<path id="wire-36" d="M258.9 170.3 H422 V318.0 H480.0" stroke="#ce2734"/><circle cx="258.9" cy="170.3" r="7" fill="#ce2734"/>
+<rect x="458.0" y="309.0" width="48" height="18" rx="3" fill="#31343a"/>
+<path id="wire-16" d="M81.1 449.7 H25 V600 H398 V343.4 H480.0" stroke="#09804c"/><circle cx="81.1" cy="449.7" r="7" fill="#09804c"/>
+<rect x="458.0" y="334.4" width="48" height="18" rx="3" fill="#31343a"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="19" font-weight="bold">
+  <text x="288" y="108" fill="#20252b">38 · GND</text>
+  <text x="286" y="198" fill="#ac1928">36 · 3V3(OUT)</text>
+  <text x="66" y="590" fill="#08673d">16 · GP12</text>
+</g>
+</svg>
